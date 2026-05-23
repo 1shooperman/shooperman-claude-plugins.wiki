@@ -43,6 +43,14 @@ A Claude Code plugin that builds personalized fitness plans using a panel of rea
 
 **Cache:** `~/.cache/fitness-coach/` (user context, staff personas, session plans)
 
+### [custom-plugin-tools](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/custom-plugin-tools)
+
+A Claude Code plugin that writes PR descriptions using four parallel agents: change summarizer, security auditor, test planner, and SDET.
+
+| Skill | Invocation | Description |
+|-------|-----------|-------------|
+| `update` | `/custom-plugin-tools:update [PR number]` | Build or refresh a PR description for the current branch or a specified PR number |
+
 ## Pages
 
 - [[Hook-Permissions]] — How the permission hook works and what it auto-approves
