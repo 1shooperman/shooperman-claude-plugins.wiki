@@ -51,6 +51,18 @@ A Claude Code plugin that writes PR descriptions using four parallel agents: cha
 |-------|-----------|-------------|
 | `update` | `/custom-plugin-tools:update [PR number]` | Build or refresh a PR description for the current branch or a specified PR number |
 
+### [slack-publish](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/slack-publish)
+
+A Claude Code plugin that converts local Markdown files to Slack `mrkdwn` and posts them as channel messages via `chat.postMessage`. Includes a compose skill for drafting before sending.
+
+| Skill | Invocation | Description |
+|-------|-----------|-------------|
+| `compose` | `/slack-publish:compose <filename> [channel]` | Draft a Markdown file in `~/.cache/slack-publish/` and optionally publish immediately |
+| `publish` | `/slack-publish:publish <markdown-file> <channel>` | Convert a `.md` file to Slack mrkdwn and post to a channel |
+
+**Prerequisites:** `SLACK_BOT_TOKEN`, bot scopes `chat:write` / `channels:read` / `groups:read`, bot invited to destination channel  
+**Cache:** `~/.cache/slack-publish/` (compose drafts)
+
 ## Pages
 
 - [[Hook-Permissions]] — How the permission hook works and what it auto-approves
