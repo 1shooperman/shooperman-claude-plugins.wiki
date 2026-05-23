@@ -10,6 +10,9 @@ The plugin install path lives inside `~/.claude/plugins/cache/`, which Claude Co
 |------|------|-----|---------------|
 | Type chart | `~/.cache/pokemon-gbl/type_chart.json` | Permanent (no expiry) | `agent-build-cache` agent |
 | GBL rankings | `plugins/pokemon-gbl/skills/get-rankings/.cache/*.json` | 48 hours | `get-rankings` skill |
+| Athlete profile | `~/.cache/fitness-coach/USER_CONTEXT.md` | Permanent (user-updated) | `onboard-user` skill |
+| Coaching staff | `~/.cache/fitness-coach/staff/<name>.md` | Permanent (user-updated) | `onboard-staff` skill |
+| Session plans | `~/.cache/fitness-coach/sessions/YYYY-MM-DD/` | Permanent | `plan` skill |
 
 ## XDG Standard
 

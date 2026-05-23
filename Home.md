@@ -31,6 +31,18 @@ A Claude Code plugin for Pokemon GO Battle League (GBL) — team building, type 
 **Data sources:** pvpoke.com (rankings), pokemondb.net (type chart)  
 **Cache:** `~/.cache/pokemon-gbl/` (type chart, permanent) · `skills/get-rankings/.cache/` (rankings, 48h TTL)
 
+### [fitness-coach](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/fitness-coach)
+
+A Claude Code plugin that builds personalized fitness plans using a panel of real-world health and fitness experts. Coaches debate in two parallel rounds; the synthesis produces a consolidated weekly plan.
+
+| Skill | Invocation | Description |
+|-------|-----------|-------------|
+| `onboard-user` | `/fitness-coach:onboard-user` | Run athlete intake and save profile to `~/.cache/fitness-coach/USER_CONTEXT.md` |
+| `onboard-staff` | `/fitness-coach:onboard-staff <name1> <name2> ...` | Build a coaching panel from named real-world experts |
+| `plan` | `/fitness-coach:plan <goal>` | Run the multi-coach debate and produce a consolidated training plan |
+
+**Cache:** `~/.cache/fitness-coach/` (user context, staff personas, session plans)
+
 ## Pages
 
 - [[Hook-Permissions]] — How the permission hook works and what it auto-approves
