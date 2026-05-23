@@ -20,16 +20,18 @@ claude plugin marketplace remove shooperman-claude-plugins
 
 ### [pokemon-gbl](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/pokemon-gbl)
 
-A Claude Code plugin for Pokemon GO Battle League (GBL) — team building, type chart lookups, and type matchup quizzes.
+A Claude Code plugin for Pokemon GO Battle League (GBL) — team building, type chart lookups, type matchup quizzes, and personal collection management.
 
 | Skill | Invocation | Description |
 |-------|-----------|-------------|
 | `type-chart` | `/pokemon-gbl:type-chart <type1> [type2]` | GO type effectiveness for single or dual types (1.6x / 0.625x / 0.39x multipliers) |
 | `quiz` | `/pokemon-gbl:quiz [n]` | Interactive type matchup quiz; optionally specify number of questions |
-| `team-builder` | `/pokemon-gbl:team-builder <cup> <cp>` | Build or evaluate a GBL team for a given cup and CP cap |
+| `team-builder` | `/pokemon-gbl:team-builder <cup> <cp>` | Build or evaluate a GBL team for a given cup and CP cap; surfaces picks from your personal collection |
+| `ingest-mons` | `/pokemon-gbl:ingest-mons [csv_path] [db_path]` | Load your GO collection from a CSV into the local mons.db |
 
-**Data sources:** pvpoke.com (rankings), pokemondb.net (type chart)  
-**Cache:** `~/.cache/pokemon-gbl/` (type chart, permanent) · `skills/get-rankings/.cache/` (rankings, 48h TTL)
+**Data sources:** pvpoke.com (rankings), pokemondb.net (type chart), personal mons.db (SQLite)  
+**Cache:** `~/.cache/pokemon-gbl/` (type chart + mons.db, permanent) · `skills/get-rankings/.cache/` (rankings, 48h TTL)  
+**MCP server:** `mons-db` — exposes `list_mons`, `search_mons`, `get_mon`, `collection_summary` to skills
 
 ### [fitness-coach](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/fitness-coach)
 
