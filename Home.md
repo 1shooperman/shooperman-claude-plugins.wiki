@@ -26,7 +26,7 @@ A Claude Code plugin for Pokemon GO Battle League (GBL) — team building, type 
 |-------|-----------|-------------|
 | `type-chart` | `/pokemon-gbl:type-chart <type1> [type2]` | GO type effectiveness for single or dual types (1.6x / 0.625x / 0.39x multipliers) |
 | `quiz` | `/pokemon-gbl:quiz [n]` | Interactive type matchup quiz; optionally specify number of questions |
-| `team-builder` | `/pokemon-gbl:team-builder <cup> <cp>` | Build or evaluate a GBL team for a given cup and CP cap; surfaces picks from your personal collection |
+| `team-builder` | `/pokemon-gbl:team-builder <cup> <cp>` | Build or evaluate a GBL team for a given cup and CP cap; voiced as HomeSliceHenry; surfaces picks from your personal collection |
 | `ingest-mons` | `/pokemon-gbl:ingest-mons [csv_path] [db_path]` | Load your GO collection from a CSV into the local mons.db |
 
 **Data sources:** pvpoke.com (rankings), pokemondb.net (type chart), personal mons.db (SQLite)  
