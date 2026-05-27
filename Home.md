@@ -65,6 +65,14 @@ A Claude Code plugin that converts local Markdown files to Slack `mrkdwn` and po
 **Prerequisites:** `SLACK_BOT_TOKEN`, bot scopes `chat:write` / `channels:read` / `groups:read`, bot invited to destination channel  
 **Cache:** `~/.cache/slack-publish/` (compose drafts)
 
+### [update-marketplace](https://github.com/1shooperman/shooperman-claude-plugins/tree/main/plugins/update-marketplace)
+
+A Claude Code plugin that updates the marketplace and all installed plugins to the latest versions.
+
+| Skill | Invocation | Description |
+|-------|-----------|-------------|
+| `update` | `/update-marketplace:update` | Update the marketplace and each installed plugin to the latest version |
+
 ## Pages
 
 - [[Hook-Permissions]] — How the permission hook works and what it auto-approves
